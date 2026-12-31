@@ -129,7 +129,8 @@ mysql, mssql, oraclesql."
   :type 'boolean)
 
 (defcustom leetcode-buffer-header
-  '(("golang" . "package main\n\n"))
+  '(("rust" . "use std::collections::*;\n\n")
+    ("golang" . "package main\n\n"))
   "Alist mapping LeetCode langSlug to header text prepended to a fresh solve buffer.
 
 The header is inserted once, at the top of the buffer, only when the buffer
